@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Next.js 14 & server actions 🌐
 
-## Getting Started
+Key Features:
+- 🗣 AI Voices using Elevenlabs AI
+- 🎨 Beautiful component system using Shadcn UI
+- 🎭 Amazing characters thanks to KenneyNL
+- 🔐 Auth using Clerk
+- 🔊 Sound effects
+- ❤️ Hearts system
+- 🌟 Points / XP system
+- 💔 No hearts left popup
+- 🚪 Exit confirmation popup
+- 🔄 Practice old lessons to regain hearts
+- 🏆 Leaderboard
+- 🗺 Quests milestones
+- 🛍 Shop system to exchange points with hearts
+- 💳 Pro tier for unlimited hearts using Stripe
+- 🏠 Landing page
+- 📊 Admin dashboard React Admin
+- 🌧 ORM using DrizzleORM
+- 💾 PostgresDB using NeonDB
+- 🚀 Deployment on Vercel
+- 📱 Mobile responsiveness
 
-First, run the development server:
+| Login  | Languages | 
+| --- | --- |
+| ![Lingo1](https://github.com/user-attachments/assets/0cea9633-5982-4228-bfad-35a7426e97e8) | ![Lingo2](https://github.com/user-attachments/assets/1074f66b-6140-4647-8132-6787c354b244)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev 
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Learn | Questions |
+| --- | --- |
+| ![Lingo3](https://github.com/user-attachments/assets/7fdf8c10-72bb-43e1-9738-c0398df0d88a) | ![Lingo4](https://github.com/user-attachments/assets/fd6df9d8-9b85-4279-b25b-2648a6b9d0d8)
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+| Correct  | Completed Lesson | 
+| --- | --- |
+| ![Lingo5](https://github.com/user-attachments/assets/eabd8cdd-5642-45fe-b90e-25e6d1946bf7) | ![Lingo6](https://github.com/user-attachments/assets/1072b6a4-2853-4a95-bdf4-287e361c600a)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+ 
+| Leaderboard | Quests |
+| --- | --- |
+| ![Lingo7](https://github.com/user-attachments/assets/c8c4618e-3827-4c10-bf4d-376df31117a4) | ![Lingo8](https://github.com/user-attachments/assets/a59638ad-2ee1-4043-b3e0-4db63af8e88b)
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+| Shop | Payment |
+| --- | --- |
+| ![Lingo9](https://github.com/user-attachments/assets/1b235c72-04cc-4539-943d-4b527eadd534) | ![Lingo10](https://github.com/user-attachments/assets/3f503404-5050-4ada-a4b9-b4aaec18f386)
